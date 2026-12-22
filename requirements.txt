@@ -29,7 +29,7 @@ pytest-flake8
 pytest-cov
 pytest-xdist
 pytest-html
-docutils==0.15
+docutils==0.23.1
 Sphinx
 
 # other tools
